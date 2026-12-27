@@ -1,6 +1,6 @@
 ---
 description: >-
-  black-widow is one of the most useful, powerful and complete offensive
+  black-widow is one of the most useful, powerful and complete
   penetration testing tool
 ---
 
@@ -10,7 +10,7 @@ description: >-
 
 ![](https://raw.githubusercontent.com/FabrizioFubelli/black-widow/master/resources/black-widow.jpg)
 
-## Offensive penetration testing tool \(Open Source\)
+## Penetration testing tool \(Open Source\)
 
 black-widow provides easy ways to execute many kinds of information gatherings and attacks.
 
@@ -139,10 +139,10 @@ If you haven't Docker, [install it](https://docs.docker.com/install/linux/docker
 
 ### Links
 
-* Homepage: [https://offensive-hub.github.io/black-widow-landing/](https://offensive-hub.github.io/black-widow-landing/)
+* Homepage: [Landing page](https://offensive-hub.github.io/black-widow-landing/)
 * PyPI: [https://pypi.org/project/black-widow](https://pypi.org/project/black-widow/)
 * GitHub: [https://github.com/FabrizioFubelli/black-widow](https://github.com/FabrizioFubelli/black-widow)
-* Docker Registry: [https://hub.docker.com/r/offensive/black-widow](https://hub.docker.com/r/offensive/black-widow)
+* Docker Registry: [Docker Hub](https://hub.docker.com/r/offensive/black-widow)
 * PPA: [Launchpad.net](https://launchpad.net/~offensive-hub/+archive/ubuntu/black-widow)
 * Free Software Directory: [https://directory.fsf.org/wiki/Black-widow](https://directory.fsf.org/wiki/black-widow)
 

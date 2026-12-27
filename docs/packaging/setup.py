@@ -15,7 +15,7 @@ setup(
     version="1.9.0",
     author="Fabrizio Fubelli",
     author_email="fabrizio@fubelli.org",
-    description="Offensive penetration testing tool",
+    description="Penetration testing tool",
     long_description=long_description,
     long_description_content_type="text/markdown",
     url="https://black-widow.it",
@@ -73,7 +73,7 @@ setup(
         ]
     },
     python_requires='>=3.6',
-    keywords='black-widow penetration testing offensive cyber security pentest sniffing',
+    keywords='black-widow penetration testing cyber security pentest sniffing',
     project_urls={
         'Documentation': 'https://github.com/offensive-hub/black-widow',
         'Source': 'https://github.com/offensive-hub/black-widow',
